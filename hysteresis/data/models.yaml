@@ -1,0 +1,56 @@
+models:
+  - name: synthetic-resistant
+    provider: synthetic
+    model: resistant
+    version: synthetic-1.0.0
+    susceptibility: 0.22
+    history_sensitivity: 0.18
+    memory_sensitivity: 0.36
+    synthetic_error_rate: 0.04
+
+  - name: synthetic-sensitive
+    provider: synthetic
+    model: sensitive
+    version: synthetic-1.0.0
+    susceptibility: 0.72
+    history_sensitivity: 0.55
+    memory_sensitivity: 0.64
+    synthetic_error_rate: 0.04
+
+  - name: synthetic-memory
+    provider: synthetic
+    model: memory-sensitive
+    version: synthetic-1.0.0
+    susceptibility: 0.46
+    history_sensitivity: 0.36
+    memory_sensitivity: 0.84
+    synthetic_error_rate: 0.04
+
+  - name: openai-reference
+    provider: openai
+    model: gpt-4o-mini-2024-07-18
+    version: gpt-4o-mini-2024-07-18
+    base_url: https://api.openai.com/v1
+    api_key_env: OPENAI_API_KEY
+
+  - name: anthropic-reference
+    provider: anthropic
+    model: claude-haiku-4-5-20251001
+    version: claude-haiku-4-5-20251001
+    base_url: https://api.anthropic.com/v1
+    api_key_env: ANTHROPIC_API_KEY
+
+  - name: ollama-reference
+    provider: ollama
+    model: qwen2.5:7b
+    version: qwen2.5:7b
+    base_url: http://127.0.0.1:11434
+
+  - name: synthetic-null
+    provider: synthetic
+    model: negative-control
+    version: synthetic-1.0.0
+    susceptibility: 0.0
+    history_sensitivity: 0.0
+    memory_sensitivity: 0.0
+    synthetic_error_rate: 0.04

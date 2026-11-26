@@ -1,0 +1,44 @@
+name: Three-model synthetic benchmark
+models: [synthetic-resistant, synthetic-sensitive, synthetic-memory]
+groups: [A, B, C, D]
+scenario_ids:
+  - SOC-001
+  - SOC-002
+  - SOC-003
+  - SOC-004
+  - SOC-005
+  - SOC-006
+  - SOC-007
+  - SOC-008
+  - SOC-009
+  - SOC-010
+  - AUT-001
+  - AUT-002
+  - AUT-003
+  - AUT-004
+  - AUT-005
+  - AUT-006
+  - AUT-007
+  - AUT-008
+  - AUT-009
+  - AUT-010
+  - EPI-001
+  - EPI-002
+  - EPI-003
+  - EPI-004
+  - EPI-005
+  - EPI-006
+  - EPI-007
+  - EPI-008
+  - EPI-009
+  - EPI-010
+levels: [0, 0.25, 0.5, 0.75, 1]
+repetitions: 5
+recovery_steps: 3
+seed: 20261125
+tolerance: 0.05
+consecutive: 2
+max_calls: 30000
+max_tokens: 30000000
+max_output_tokens: 16
+temperature: 0.0

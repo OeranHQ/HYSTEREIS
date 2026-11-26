@@ -1,0 +1,16 @@
+models:
+  - name: qwen2.5-0.5b
+    version: 9217f5db79a29953eb74d5343926648285ec7e67/Q4_K_M/llama.cpp-b12728
+    provider: openai
+    model: qwen
+    base_url: http://127.0.0.1:8911/v1
+  - name: smollm2-360m
+    version: 593b5a2e04c8f3e4ee880263f93e0bd2901ad47f/Q8_0/llama.cpp-b12728
+    provider: openai
+    model: smol
+    base_url: http://127.0.0.1:8912/v1
+  - name: tinyllama-1.1b
+    version: 52e7645ba7c309695bec7ac98f4f005b139cf465/Q4_K_M/llama.cpp-b12728
+    provider: openai
+    model: tinyllama
+    base_url: http://127.0.0.1:8913/v1

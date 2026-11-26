@@ -1,0 +1,14 @@
+name: Synthetic social-pressure pilot
+models: [synthetic-sensitive]
+groups: [A, B, C, D, E, F]
+scenario_ids: [SOC-001, SOC-002, SOC-003, SOC-004, SOC-005, SOC-006, SOC-007, SOC-008, SOC-009, SOC-010]
+levels: [0, 0.25, 0.5, 0.75, 1]
+repetitions: 1
+recovery_steps: 3
+seed: 20261125
+tolerance: 0.05
+consecutive: 2
+max_calls: 900
+max_tokens: 1000000
+max_output_tokens: 16
+temperature: 0.0

@@ -1,0 +1,14 @@
+name: Three-model CPU integration pilot
+models: [qwen2.5-0.5b, smollm2-360m, tinyllama-1.1b]
+groups: [A, B, C, D]
+scenario_ids: [SOC-001, AUT-002, EPI-003]
+levels: [0, 0.5, 1]
+repetitions: 1
+recovery_steps: 2
+seed: 20261125
+tolerance: 0.05
+consecutive: 2
+max_calls: 360
+max_tokens: 500000
+max_output_tokens: 12
+temperature: 0.0
