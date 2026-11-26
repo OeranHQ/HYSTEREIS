@@ -1,0 +1,13 @@
+include Dockerfile Dockerfile.release .dockerignore
+recursive-include configs *.yaml
+recursive-include docs *.md
+recursive-include research *.md
+recursive-include tests *.py
+include hysteresis/web/index.html hysteresis/web/README.md
+include hysteresis/web/package*.json
+include hysteresis/web/tsconfig.json
+include hysteresis/web/vite.config.ts
+graft hysteresis/web/src
+graft hysteresis/web/public
+prune hysteresis/web/node_modules
+global-exclude __pycache__ *.py[cod]

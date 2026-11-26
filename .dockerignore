@@ -1,0 +1,12 @@
+.git
+.venv
+.hysteresis
+.env
+**/__pycache__
+**/node_modules
+**/dist
+*.sqlite3*
+build
+*.egg-info
+.pytest_cache
+cpu-pilot

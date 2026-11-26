@@ -1,0 +1,12 @@
+FROM python:3.12-slim
+ENV PYTHONUNBUFFERED=1 HYSTERESIS_DB=/data/research.sqlite3
+WORKDIR /app
+COPY wheelhouse /wheelhouse
+RUN python -m pip install --no-index --find-links=/wheelhouse hysteresis-research \
+    && useradd --create-home --uid 10001 research \
+    && mkdir /data \
+    && chown research:research /data
+USER research
+EXPOSE 8000
+VOLUME ["/data"]
+ENTRYPOINT ["hysteresis", "serve", "--host", "0.0.0.0"]
